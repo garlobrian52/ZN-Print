@@ -29,9 +29,24 @@
           "anchor": "Blog",
           "href": "https://mintlify.com/blog",
           "icon": "newspaper"
+        },
+        {
+          "anchor": "Untitled Anchor",
+          "href": "https://home.atlassian.com/o/9d71de6c-6696-46cb-beea-f597d251a1f4/people/712020%3A267f82c3-73f9-45b2-96b5-882b767ce28e?cloudId=6b312c5b-db19-4460-a339-010c08de09a0&tab=goals"
         }
       ]
-    }
+    },
+    "groups": [
+      {
+        "group": "Getting Started",
+        "pages": [
+          "index",
+          "quickstart",
+          "index",
+          "quickstart"
+        ]
+      }
+    ]
   },
   "logo": {
     "light": "/logo/light.svg",
